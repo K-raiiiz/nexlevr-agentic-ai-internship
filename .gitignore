@@ -3,3 +3,5 @@ __pycache__/
 *.py[cod]
 .env
 !.env.example
+quest-01-first-tool-using-ai/sample_output.txt
+quest-01-first-tool-using-ai/debugging_notes.txt

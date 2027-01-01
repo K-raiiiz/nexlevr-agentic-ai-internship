@@ -20,3 +20,20 @@ pip install -r requirements.txt
 cp .env.example .env   # add your GEMINI_API_KEY
 python tool_lookup.py  # verify local lookup without API calls
 python main.py         # run the full tool-use loop
+```
+
+## Sample Output
+
+```text
+[Step 1-2] User asked: 'How much does the wireless mouse cost and is it in stock?'
+[Step 3] Gemini requested tool: get_product_price({'product_name': 'wireless mouse'})
+[Step 4] Executed locally -> {'found': True, 'name': 'Wireless Mouse', 'price_inr': 1299, 'in_stock': True}
+[Step 5] Final answer generated.
+Final Answer: The Wireless Mouse costs ₹1,299 and is currently in stock.
+
+[Step 1-2] User asked: 'Do you have a webcam in stock?'
+[Step 3] Gemini requested tool: get_product_price({'product_name': 'webcam'})
+[Step 4] Executed locally -> {'found': False, 'query': 'webcam', 'error': 'Product not found'}
+[Step 5] Final answer generated.
+Final Answer: We currently don't have a webcam in our catalog.
+```
